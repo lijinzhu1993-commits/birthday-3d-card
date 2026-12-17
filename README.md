@@ -4,6 +4,10 @@
 
 A standalone interactive **3D Particle Birthday Greeting Card** powered by **Three.js, custom GLSL shaders, and a Web Audio polyphonic celesta music box**. Features full bilingual (`zh` / `en`) support, a 3-step candle-lighting & wish ceremony, a golden-framed photo window with lightbox zoom, and serverless `#g=...` encrypted URL sharing.
 
+- **在线体验预览 | Live Preview**: https://lijinzhu1993-commits.github.io/birthday-3d-card/
+- **爱发电官方创作者主页 | Afdian Creator Homepage**: https://afdian.com/a/stardustxmas
+- **定制同款生日贺卡（解锁专属制卡后台）| Create Your Own**: https://afdian.com/item/5750ee2cf94111f1982e525400c8052f
+
 ---
 
 ## 核心特性 | Highlights
